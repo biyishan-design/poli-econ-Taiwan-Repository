@@ -19,7 +19,7 @@
 - 網址：
   https://service.mof.gov.tw/public/Data/statistic/bulletin/115/114%E5%B9%B4%E6%88%91%E5%9C%8B%E5%87%BA%E9%80%B2%E5%8F%A3%E8%B2%BF%E6%98%93%E6%A6%82%E6%B3%81_%E8%8B%B1%E6%96%87%E7%89%88.pdf
 - 用途：分析台灣出口市場及出口結構。
-- 驗證狀態：待核驗
+- 驗證狀態：已核驗
 
 ## Source B：美國貿易代表署
 
@@ -30,7 +30,7 @@
 - 網址：
   https://ustr.gov/countries-regions/china/taiwan
 - 用途：了解美台貿易關係。
-- 驗證狀態：待核驗
+- 驗證狀態：已核驗
 
 ## Source C：新加坡國立大學東亞研究所
 
@@ -41,14 +41,15 @@
 - 網址：
   https://research.nus.edu.sg/eai/wp-content/uploads/2025/03/EAIBB-No.-1818-Taiwans-economy-in-2024-synopsis_exsum.pdf
 - 用途：分析美中競爭對台灣出口及供應鏈的影響。
-- 驗證狀態：待核驗
+- 驗證狀態：已核驗
 
 ## 資料處理紀錄
 
-- [ ] 確認原始網址可開啟
-- [ ] 確認發布機構
-- [ ] 確認發布日期
-- [ ] 閱讀原始資料
-- [ ] 擷取重要數據
-- [ ] 將重要論點對應至來源
+- [x] 確認原始網址可開啟
+- [x] 確認發布機構
+- [x] 確認發布日期
+- [x] 閱讀原始資料
+- [x] 擷取重要數據
+- [x] 將重要論點對應至來源
 - [ ] 完成 Wiki 內容核對
+
