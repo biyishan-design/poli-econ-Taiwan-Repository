@@ -3,7 +3,8 @@
 
 > POLI × ECON｜美中競爭下的台灣經濟
 > 案例編號：CASE-002
-> 研究期間：2021–2026
+> 研究期間：2022–2025（政策事件與來源涵蓋期間）
+
 
 ## 一、研究摘要
 
@@ -43,14 +44,34 @@
 - 擴大部分外國製造產品的管制範圍，並涵蓋特定列入實體清單的中國企業。
 - 限制美國人士在未取得許可的情況下，支援中國境內特定先進半導體製造設施的開發或生產活動。
 
-
 ### 2. 2023年政策調整
 
-美國進一步更新先進運算晶片及半導體製造設備相關管制，調整部分技術門檻與適用範圍。
+2023年10月17日，美國商務部 BIS 再度更新先進運算晶片及半導體製造設備出口管制規則。
+
+主要調整包括：
+
+- 調整先進運算晶片的技術管制門檻，增加效能密度等判斷標準。
+- 擴大部分半導體製造設備的管制範圍。
+- 將更多涉及先進運算晶片開發的中國企業及相關實體納入實體清單。
+- 加強防止透過第三地或其他交易方式規避出口管制的措施。
+
+這代表美國出口管制政策並非停留在2022年的規定，而是隨著技術發展及政策需求持續調整。
+範圍。
 
 ### 3. 2024至2025年政策發展
 
-美國持續調整出口管制，涉及先進製造設備、先進封裝、高頻寬記憶體及相關中國企業。
+2024年12月2日，美國 BIS 再度加強對中國先進半導體製造能力的限制。
+
+主要措施包括：
+
+- 新增24類半導體製造設備管制。
+- 新增3類半導體製造相關軟體工具管制。
+- 將高頻寬記憶體（HBM）納入新的管制措施。
+- 新增140個中國相關實體至實體清單，並修改部分既有列管項目。
+
+2025年1月15日，BIS 再次更新先進運算晶片出口管制，強化晶圓代工廠及封裝業者的客戶審查與盡職調查要求，並新增16個實體至實體清單。
+
+整體而言，美國出口管制已從限制特定晶片及製造設備，逐步延伸至高頻寬記憶體、供應鏈查核及防止技術轉移等面向。
 
 因此，出口管制並不是單一政策，而是持續調整的政策體系。
 
@@ -164,6 +185,27 @@ Taiwan Semiconductor Industry Overview
 https://mice.meettaiwan.com/meettaiwan/home/public/download/202604/T-77029397.pdf
 
 用途：了解台灣半導體產業地位及供應鏈優勢。
+
+### Source D：美國商務部 BIS
+
+Commerce Strengthens Export Controls to Restrict China’s Capability to Produce Advanced Semiconductors for Military Applications
+
+發布日期：2024-12-02
+
+https://www.bis.gov/press-release/commerce-strengthens-export-controls-restrict-chinas-capability-produce-advanced-semiconductors-military
+
+用途：確認2024年12月先進半導體製造設備、高頻寬記憶體及實體清單相關管制措施。
+
+### Source E：美國商務部 BIS
+
+Commerce Strengthens Restrictions on Advanced Computing Semiconductors to Enhance Foundry Due Diligence and Prevent Diversion to PRC
+
+發布日期：2025-01-15
+
+https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-enhance-foundry-due-diligence-prevent
+
+用途：確認2025年先進運算晶片出口管制及晶圓代工廠客戶審查要求。
+
 
 ## 十、相關 Wiki
 
