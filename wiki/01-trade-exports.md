@@ -117,10 +117,11 @@ https://research.nus.edu.sg/eai/wp-content/uploads/2025/03/EAIBB-No.-1818-Taiwan
 
 | 研究論點 | 對應來源 | 證據類型 |
 |---|---|---|
-| 台灣出口市場結構發生變化 | Source A | 官方統計 |
-| 美國與台灣貿易關係密切 | Source B | 官方貿易資料 |
-| 美中競爭影響台灣供應鏈布局 | Source C | 研究分析 |
-| AI 需求推動台灣出口成長 | Source A、Source C | 統計與研究 |
+| 2025年美國重新成為台灣最大出口市場 | Source A | 官方出口統計 |
+| 2025年AI需求帶動ICT產品出口成長 | Source A | 官方產業出口統計 |
+| 美中競爭促使全球ICT供應鏈及生產布局調整 | Source C | 研究分析 |
+| 台灣出口市場逐漸降低對中國及香港的依賴 | Source A、Source C | 官方統計與研究分析 |
+
 
 ## 十一、研究限制
 
