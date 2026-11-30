@@ -107,6 +107,12 @@ https://www.ustr.gov/countries-regions/china/taiwan
 Taiwan's Economy in 2024: Moderate Economic Expansion Amid US-China Rivalry
 https://research.nus.edu.sg/eai/wp-content/uploads/2025/03/EAIBB-No.-1818-Taiwans-economy-in-2024-synopsis_exsum.pdf
 
+## 九、相關 Wiki
+
+- 02 美中科技競爭與台灣半導體產業
+- 03 美中競爭與台灣企業投資
+- 04 美中競爭與台灣金融市場
+
 ## 十、資料來源與論點對照
 
 | 研究論點 | 對應來源 | 證據類型 |
@@ -133,8 +139,4 @@ https://research.nus.edu.sg/eai/wp-content/uploads/2025/03/EAIBB-No.-1818-Taiwan
 - 比較美中競爭對台灣產業的機會與風險。
 
 
-## 九、相關 Wiki
 
-- 02 美中科技競爭與台灣半導體產業
-- 03 美中競爭與台灣企業投資
-- 04 美中競爭與台灣金融市場
